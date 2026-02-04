@@ -2,7 +2,13 @@ import "bootstrap/dist/css/bootstrap.min.css"; // import Bootstrap stylesheet
 import MyNav from "./components/MyNav";
 import MyFooter from "./components/MyFooter";
 import Welcome from "./components/Welcome";
-import AllTheBooks from "./components/AllTheBooks";
+// import AllTheBooks from "./components/AllTheBooks";
+import BookList from "./components/BookList";
+import scifiBooksList from "./data/scifi.json";
+import fantasyBooksList from "./data/fantasy.json";
+import historyBooksList from "./data/history.json";
+import horrorBooksList from "./data/horror.json";
+import romanceBooksList from "./data/romance.json";
 
 function App() {
   return (
@@ -12,7 +18,7 @@ function App() {
         <Welcome></Welcome>
       </header>
       <main className="min-vh-100 bg-dark py-4 px-3 px-sm-0">
-        <AllTheBooks></AllTheBooks>
+        <BookList booksList={scifiBooksList}></BookList>
       </main>
       <footer className="sticky-bottom">
         <MyFooter></MyFooter>
